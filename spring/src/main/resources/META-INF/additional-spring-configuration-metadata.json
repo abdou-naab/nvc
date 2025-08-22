@@ -1,0 +1,44 @@
+{
+  "properties": [
+    {
+      "name": "allowed.origins",
+      "type": "java.lang.String",
+      "description": "Origines autorisées pour CORS"
+    },
+    {
+      "name": "api.key",
+      "type": "java.lang.String",
+      "description": "Clé API pour services externes"
+    },
+    {
+      "name": "app.storage.path",
+      "type": "java.lang.String",
+      "description": "Chemin de stockage (ex: next/public/storage)"
+    },
+    {
+      "name": "diff_chain_threshold",
+      "type": "java.lang.Integer",
+      "description": "Seuil minimal pour chaîner les diffs"
+    },
+    {
+      "name": "jwt.expiration",
+      "type": "java.lang.Long",
+      "description": "Durée de vie du JWT en millisecondes"
+    },
+    {
+      "name": "jwt.refresh-token.expiration",
+      "type": "java.lang.Long",
+      "description": "Durée de vie du refresh token en millisecondes"
+    },
+    {
+      "name": "jwt.secretKey",
+      "type": "java.lang.String",
+      "description": "Clé secrète pour signer les JWT (ne pas committer)"
+    },
+    {
+      "name": "spring.web.resources.static-locations",
+      "type": "java.lang.String",
+      "description": "Emplacements statiques (classpath) pour ressources web"
+    }
+  ]
+}
